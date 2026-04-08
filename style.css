@@ -1,0 +1,222 @@
+*{padding: 0;
+margin: 0;}
+
+.header1 {
+    padding: 30px 0;
+}
+.header__container, .section1_container, .eqhint_container, .headereq{
+    max-width: 1069px;
+    margin: auto;
+}
+.header__nav, .headereq{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header__list, .headereq__list{
+    display: flex;
+    list-style: none;
+    gap: 49px;
+}
+
+ul {text-decoration: none;}
+
+.header__list-link{
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.47px;
+    color: gray;
+}
+.header__list-link.active{
+    color: black;
+    border-bottom: 2px solid red;
+    padding-bottom: 10px;
+}
+a {text-decoration: none;}
+
+.header__list-link:hover{
+    color: black;
+}
+.header__button{
+    font-weight: 700;
+    color: white;
+    font-size: 17px;
+    padding: 19px 59px;
+    background: gray;
+    border-radius: 10px;
+}
+.section1{
+    padding-block: 70px 0;
+}
+
+.section1_title{
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: -2.5px;
+    line-height: 77px;
+    color: black;
+}
+.section1_desc{
+    font-size: 20px;
+    letter-spacing: -0.63px;
+    line-height: 30px;
+    color: grey;
+    margin-top: 30px;
+}
+
+.eqhint {
+    padding-block: 30px;
+}
+
+.eqhint_list {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+}
+.eqhint_list-item{
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 0.47px;
+    color: grey;
+}
+
+.headereq__list__item{
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 0.47px;
+    color: grey;
+}
+
+.hint-section{
+    padding-block: 40px;
+}
+.hint-section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    color: black;
+    margin-bottom: 24px;
+    border-bottom: 2px solid red;
+    padding-bottom: 10px;
+    max-width: 1069px;
+    margin-inline: auto;
+    }
+
+        
+.hint-container {
+    max-width: 1069px;
+    margin: auto;
+}
+
+        
+ .hint__list {
+    display: flex;
+    justify-content: flex-start;
+    gap: 40px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+        
+.hint__list-item {
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 0.47px;
+    color: grey;
+    flex: 1 1 260px;
+    max-width: 320px;
+}
+
+.hint__list-item h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 8px;
+    letter-spacing: 0.3px;
+}
+
+.hint__list-item p,
+.hint__list-item ul {
+    font-size: 15px;
+    font-weight: 400;
+    color: grey;
+    line-height: 1.7;
+}
+
+.hint-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+.drug-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 14px 0;
+    border-bottom: 1px solid ;
+    gap: 20px;
+}
+
+.drug-item-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: black;
+    min-width: 220px;
+}
+
+.drug-item-dose {
+    font-size: 14px;
+    font-weight: 400;
+    color: grey;
+    flex: 1;
+    line-height: 1.6;
+}
+
+.drug-item-tag {
+    font-size: 12px;
+    font-weight: 700;
+    color: red;
+    white-space: nowrap;
+}
+
+    
+.back-link {
+    display: inline-block;
+    margin: 20px 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: grey;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid red;
+    padding-bottom: 4px;
+}
+
+.reg-section{
+    padding-block: 70px;
+}
+.reg-container{
+    max-width: 1069px;
+    margin: auto;
+}
+
+.reg-form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 480px;}
+
+.reg-submit{
+    font-weight: 700;
+    color: white;
+    font-size: 17px;
+    padding: 19px 59px;
+    background: gray;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    align-self: flex-start;
+    transition: background 0.2s;
+}

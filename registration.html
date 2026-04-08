@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайтик</title>
+    <link rel="stylesheet" href="style.css">
+    <link: rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
+</head>
+<body>
+    <header class="header1">
+        <div class="header__container">
+            <nav class="header__nav">
+                <image src="images/doc1.svg">
+
+                </imag>
+                
+                <ul class="header__list">
+                    <li class="header__list-item">
+                        <a class="header__list-link active" href="index.html">ГЛАВНАЯ</a>
+                    </li>
+                    <li class="header__list-item">
+                        <a class="header__list-link" href="therapia.html">Терапия</a>
+                    </li>
+                    <li class="header__list-item">
+                        <a class="header__list-link" href="surgeon.html">Хирургия</a>
+                    </li>
+                </ul>
+                <a class="header__button" href="registration.html">РЕГИСТРАЦИЯ</a>
+            </nav>
+ </div>
+ </header>
+
+  <main>
+    <section class="section1">
+        <div class="section1_container">
+            <div class="section1_text">
+                <h1 class="section1_title">Регистрация</h1>
+                <p class="section1_desc">Заполните данные, чтобы продолжить.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="reg-section">
+        <div class="reg-container">
+            <div class="reg-form">
+
+                <label for="firstname">Имя</label>
+                <input type="text" id="firstname" placeholder="Введите имя">
+
+                <label for="lastname">Фамилия</label>
+                <input type="text" id="lastname" placeholder="Введите фамилию">
+
+                <label for="birthyear">Год рождения</label>
+                <input type="number" id="birthyear" placeholder="Например: 2000" min="1900" max="2025">
+
+                    
+                <button class="reg-submit" onclick="window.location.href='index.html'">
+                    ЗАРЕГИСТРИРОВАТЬСЯ
+                </button>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+</body>
+</html>
